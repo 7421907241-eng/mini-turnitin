@@ -1,0 +1,12 @@
+nltk
+scikit-learn
+sentence-transformers
+spacy
+transformers
+torch
+streamlit
+PyMuPDF
+python-docx
+datasketch
+plotly
+pandas
